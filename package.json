@@ -1,0 +1,20 @@
+{
+  "name": "post-fast",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Upload local videos to TikTok user inbox (drafts) via the official Content Posting API. Multi-account ready.",
+  "scripts": {
+    "tiktok:login": "tsx scripts/tiktok-login.ts",
+    "tiktok:upload": "tsx scripts/run-tiktok-upload.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.4",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.3"
+  }
+}
